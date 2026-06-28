@@ -1,2 +1,4 @@
 # .torrent-file-parser
-just a torrent file parser
+Usage:
+
+./torrentparser filename.torrent
